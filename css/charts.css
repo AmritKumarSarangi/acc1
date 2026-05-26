@@ -1,0 +1,96 @@
+/* ═══════════════════════════════════════════
+   Chart Container Styles
+   ═══════════════════════════════════════════ */
+.chart-container {
+    position: relative;
+    width: 100%;
+    padding: var(--space-md);
+}
+
+.chart-container canvas {
+    width: 100% !important;
+    max-height: 320px;
+}
+
+.chart-container.chart-sm canvas { max-height: 200px; }
+.chart-container.chart-lg canvas { max-height: 440px; }
+
+.chart-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--space-md);
+}
+
+.chart-title {
+    font-size: var(--font-base);
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.chart-legend-custom {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    flex-wrap: wrap;
+    margin-top: var(--space-sm);
+}
+
+.chart-legend-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    font-size: var(--font-xs);
+    color: var(--text-secondary);
+}
+
+.chart-legend-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: var(--radius-full);
+    flex-shrink: 0;
+}
+
+.chart-period-selector {
+    display: flex;
+    gap: 2px;
+    background: var(--bg-tertiary);
+    border-radius: var(--radius-sm);
+    padding: 2px;
+}
+
+.chart-period-btn {
+    padding: 4px 12px;
+    border: none;
+    background: none;
+    border-radius: 4px;
+    font-size: var(--font-xs);
+    font-weight: 600;
+    color: var(--text-tertiary);
+    cursor: pointer;
+    font-family: var(--font-family);
+    transition: all var(--transition-fast);
+}
+
+.chart-period-btn:hover { color: var(--text-primary); }
+.chart-period-btn.active {
+    background: var(--bg-secondary);
+    color: var(--color-primary-light);
+    box-shadow: var(--shadow-sm);
+}
+
+/* Chart grid layouts */
+.charts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-md);
+    margin-bottom: var(--space-xl);
+}
+
+.charts-grid .card.full-width {
+    grid-column: 1 / -1;
+}
+
+@media (max-width: 1024px) {
+    .charts-grid { grid-template-columns: 1fr; }
+}

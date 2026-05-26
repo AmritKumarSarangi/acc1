@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <base target="_top">
+    <style>
+      body {
+        font-family: 'Inter', -apple-system, sans-serif;
+        padding: 16px;
+        background: #F9FAFB;
+        color: #1F2937;
+      }
+      h2 { margin-top: 0; font-size: 18px; color: #0D9488; }
+      .btn {
+        display: block;
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 12px;
+        background: #0D9488;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-weight: 500;
+        cursor: pointer;
+        text-align: center;
+      }
+      .btn:hover { background: #0B7A75; }
+      .btn-secondary { background: #E5E7EB; color: #374151; }
+      .btn-secondary:hover { background: #D1D5DB; }
+      .card {
+        background: white;
+        padding: 16px;
+        border-radius: 8px;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        margin-bottom: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>NGO Tools</h2>
+    
+    <div class="card">
+      <p style="font-size: 14px; margin-top: 0;">Quick actions for Google Sheets accounting.</p>
+      
+      <button class="btn" onclick="google.script.run.generateMonthlyReport()">
+        Generate Monthly Report
+      </button>
+      
+      <button class="btn" onclick="google.script.run.sendEmailReport()">
+        Email Summary Report
+      </button>
+      
+      <button class="btn btn-secondary" onclick="google.script.run.createBackup()">
+        Backup Spreadsheet
+      </button>
+      
+      <button class="btn btn-secondary" onclick="google.script.run.recalculateAssets()">
+        Recalculate Assets
+      </button>
+    </div>
+    
+    <div style="font-size: 12px; color: #6B7280; text-align: center;">
+      NGO Accounting Suite v1.0
+    </div>
+  </body>
+</html>
